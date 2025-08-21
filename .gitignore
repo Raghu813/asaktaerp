@@ -1,0 +1,13 @@
+# ignore bench runtime stuff
+env/
+logs/
+node_modules/
+sites/*/private/
+sites/*/public/files/
+sites/*/site_config.json
+sites/common_site_config.json
+*.pyc
+*.swp
+
+# allow deployment folder
+!/deployment/
